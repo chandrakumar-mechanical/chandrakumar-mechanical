@@ -1,16 +1,13 @@
-## Hi there 👋
+<a href="https://github.com/chandrakumar-mechanical/mechanical-design-portfolio"><img src="https://raw.githubusercontent.com/chandrakumar-mechanical/mechanical-design-portfolio/main/images/banner.png" alt="Chandra Kumar K, Mechanical Design Engineer"></a>
 
-<!--
-**chandrakumar-mechanical/chandrakumar-mechanical** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Looking for:** Design Engineer, Mechanical Draftsman or Piping Design roles.
 
-Here are some ideas to get you started:
+I make fabrication drawings and BOMs for plant steelwork and conveyor structures, using AutoCAD and SolidWorks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [See my full design portfolio](https://github.com/chandrakumar-mechanical/mechanical-design-portfolio)
+
+<p>
+<a href="https://github.com/chandrakumar-mechanical/mechanical-design-portfolio/tree/main/03-autocad-projects/P01_Flanged_Coupling"><img src="https://raw.githubusercontent.com/chandrakumar-mechanical/mechanical-design-portfolio/main/images/card_P01.png" width="32%" alt="P01 Flanged coupling"></a>
+<a href="https://github.com/chandrakumar-mechanical/mechanical-design-portfolio/tree/main/03-autocad-projects/P02_Plummer_Block"><img src="https://raw.githubusercontent.com/chandrakumar-mechanical/mechanical-design-portfolio/main/images/card_P02.png" width="32%" alt="P02 Plummer block"></a>
+<a href="https://github.com/chandrakumar-mechanical/mechanical-design-portfolio/tree/main/03-autocad-projects/P03_Sheet_Metal_Bracket"><img src="https://raw.githubusercontent.com/chandrakumar-mechanical/mechanical-design-portfolio/main/images/card_P03.png" width="32%" alt="P03 Sheet metal bracket"></a>
+</p>
