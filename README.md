@@ -1,5 +1,7 @@
 <a href="https://github.com/chandrakumar-mechanical/mechanical-design-portfolio"><img src="https://raw.githubusercontent.com/chandrakumar-mechanical/mechanical-design-portfolio/main/images/banner.png" alt="Chandra Kumar K, Mechanical Design Engineer"></a>
 
+**Contact:** [LinkedIn - Chandra Kumar K](https://www.linkedin.com/in/chandra-kumar-k-mech) | Chennai, Tamil Nadu, India
+
 **Looking for:** Design Engineer, Mechanical Draftsman or Piping Design roles.
 
 I make fabrication drawings and BOMs for plant steelwork and conveyor structures, using AutoCAD and SolidWorks.
